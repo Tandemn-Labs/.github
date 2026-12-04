@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="644" viewBox="0 0 1024 644" role="img" aria-labelledby="title desc">
+  <title id="title">Tandemn: fleet-wide planning, local serving</title>
+  <desc id="desc">Jobs, resources, and serving metrics feed Koi. A validated global plan is reconciled by an operator in each cluster. Existing serving frameworks retain local routing and autoscaling. Dynamo, llm-d, and AIBrix integrations are incoming.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1 L6 4 L1 7" fill="none" stroke="#0d7a80" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="feedback" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1 L6 4 L1 7" fill="none" stroke="#8c959f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="1022" height="642" rx="16" fill="#f6f8fa" stroke="#d1d9e0"/>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="32" y="34" font-size="13" font-weight="700" letter-spacing="1.2" fill="#0d7a80">FLEET-WIDE PLANNING. LOCAL SERVING.</text>
+
+    <g fill="#ffffff" stroke="#d1d9e0">
+      <rect x="32" y="58" width="304" height="88" rx="10"/>
+      <rect x="360" y="58" width="304" height="88" rx="10"/>
+      <rect x="688" y="58" width="304" height="88" rx="10"/>
+    </g>
+    <g font-size="18" font-weight="600" fill="#1f2328">
+      <text x="50" y="88">Jobs</text>
+      <text x="378" y="88">Live resource map</text>
+      <text x="706" y="88">Serving metrics</text>
+    </g>
+    <g font-size="14" fill="#59636e">
+      <text x="50" y="114">Online latency targets</text>
+      <text x="50" y="133">Batch deadlines + constraints</text>
+      <text x="378" y="114">Clusters, clouds, regions</text>
+      <text x="378" y="133">Accelerators + available capacity</text>
+      <text x="706" y="114">Observed latency + throughput</text>
+      <text x="706" y="133">Evidence for the next plan</text>
+    </g>
+
+    <g fill="none" stroke="#0d7a80" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)">
+      <path d="M184 146 V168 H390 V196"/>
+      <path d="M512 146 V196"/>
+      <path d="M840 146 V168 H634 V196"/>
+    </g>
+
+    <rect x="278" y="196" width="468" height="132" rx="12" fill="#e8f5f4" stroke="#399197" stroke-width="1.4"/>
+    <text x="304" y="220" font-size="11" font-weight="700" letter-spacing="1.1" fill="#0d7a80">GLOBAL PLANNER</text>
+    <text x="512" y="254" text-anchor="middle" font-size="30" font-weight="650" fill="#1f2328">Koi</text>
+    <text x="512" y="280" text-anchor="middle" font-size="16" fill="#1f2328">Predict · score · validate · learn</text>
+    <text x="512" y="306" text-anchor="middle" font-size="14" fill="#3d5553">Placement · configuration · replica bounds</text>
+
+    <path d="M512 328 V370 M512 370 H264 V386 M512 370 H760 V386" fill="none" stroke="#0d7a80" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M264 378 V386 M760 378 V386" fill="none" stroke="#0d7a80" stroke-width="1.8" marker-end="url(#arrow)"/>
+    <text x="526" y="354" font-size="14" fill="#0d7a80">validated GlobalPlan</text>
+
+    <g fill="#ffffff" stroke="#d1d9e0">
+      <rect x="32" y="386" width="464" height="194" rx="12"/>
+      <rect x="528" y="386" width="464" height="194" rx="12"/>
+    </g>
+    <g font-size="18" font-weight="600" fill="#1f2328">
+      <text x="50" y="414">Cluster A</text>
+      <text x="546" y="414">Cluster B</text>
+    </g>
+    <g font-size="13" fill="#59636e" text-anchor="end">
+      <text x="478" y="414">cloud / region / on-prem</text>
+      <text x="974" y="414">cloud / region / on-prem</text>
+    </g>
+    <g fill="#f6f8fa" stroke="#d1d9e0">
+      <rect x="50" y="430" width="428" height="44" rx="8"/>
+      <rect x="546" y="430" width="428" height="44" rx="8"/>
+    </g>
+    <g font-size="16" font-weight="600" fill="#1f2328" text-anchor="middle">
+      <text x="264" y="458">Tandemn cluster operator</text>
+      <text x="760" y="458">Tandemn cluster operator</text>
+    </g>
+    <g fill="none" stroke="#0d7a80" stroke-width="1.8" marker-end="url(#arrow)">
+      <path d="M264 474 V495"/>
+      <path d="M760 474 V495"/>
+    </g>
+    <g font-size="16" font-weight="600" fill="#1f2328" text-anchor="middle">
+      <text x="264" y="519">Existing serving framework</text>
+      <text x="760" y="519">Existing serving framework</text>
+    </g>
+    <g font-size="13" fill="#59636e" text-anchor="middle">
+      <text x="264" y="542">Local routing · autoscaling · model lifecycle</text>
+      <text x="760" y="542">Local routing · autoscaling · model lifecycle</text>
+      <text x="264" y="565">Inference engines + Kubernetes</text>
+      <text x="760" y="565">Inference engines + Kubernetes</text>
+    </g>
+
+    <path d="M992 542 H1008 V102 H992" fill="none" stroke="#8c959f" stroke-width="1.5" stroke-dasharray="5 5" stroke-linejoin="round" marker-end="url(#feedback)"/>
+    <text x="512" y="612" text-anchor="middle" font-size="14" font-weight="600" fill="#59636e">Incoming integrations: NVIDIA Dynamo · llm-d · AIBrix</text>
+  </g>
+</svg>
