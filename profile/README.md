@@ -18,6 +18,7 @@
 <p align="center">
   <a href="https://docs.tandemn.com/"><img src="https://img.shields.io/badge/Documentation-Read-0F766E?logo=readthedocs&amp;logoColor=white" alt="Read the documentation"></a>
   <a href="https://arxiv.org/abs/2610.24355"><img src="https://img.shields.io/badge/Research-Koi-2563EB" alt="Read the Koi research paper"></a>
+  <a href="https://github.com/Tandemn-Labs/.github/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-Apache_2.0-blue.svg" alt="Profile repository license: Apache 2.0"></a>
   <a href="https://github.com/Tandemn-Labs/tandemn-koi"><img src="https://img.shields.io/badge/Open_source-Explore-475569?logo=github&amp;logoColor=white" alt="Explore the open-source planner"></a>
   <a href="https://github.com/Tandemn-Labs/tandemn-koi#next-steps"><img src="https://img.shields.io/badge/Status-In_development-7C3AED" alt="In development — see the roadmap"></a>
 </p>
@@ -103,7 +104,6 @@ These integrations are **in development, not yet released**. Follow the [cluster
 | --- | --- |
 | **[tandemn-koi](https://github.com/Tandemn-Labs/tandemn-koi)** | The global planner: candidate search, performance prediction, validation, and evidence-guided learning. |
 | **[cluster-operator](https://github.com/Tandemn-Labs/cluster-operator)** | The per-cluster Kubernetes operator for plan reconciliation and resource reporting; in development. |
-| **[tandemn-system](https://github.com/Tandemn-Labs/tandemn-system)** | Execution and orchestration components. |
 | **[Tandemn-docs](https://github.com/Tandemn-Labs/Tandemn-docs)** | Documentation, architecture, and API references. |
 
 [Browse all repositories →](https://github.com/orgs/Tandemn-Labs/repositories)
@@ -146,4 +146,6 @@ Have an idea? Start a conversation in [Koi issues](https://github.com/Tandemn-La
 
 **Get more from the GPUs you already have. Plan the fleet, not just the next deployment.**
 
-*Tandemn’s components are open source. See each repository for its license, setup requirements, and development status.*
+**License:** This organization profile repository is licensed under the [Apache License 2.0](https://github.com/Tandemn-Labs/.github/blob/main/LICENSE).
+
+*Individual Tandemn projects retain their own repository licenses. See each project’s repository for setup requirements and development status.*
